@@ -2,7 +2,7 @@
  "meta": {
   "data_ds": "2026-12-14",
   "goods_ds": "2026-12-12",
-  "update_time": "2026-12-14 11:52",
+  "update_time": "2026-12-14 16:50",
   "month": "2026-12",
   "quarter": "FY27Q3",
   "month_time": 45.2,
@@ -22,7 +22,7 @@
   "active": 236.0,
   "active_target": 30.0,
   "active_pct": 786.6666666666666,
-  "week_add": null
+  "week_add": -500.0
  },
  "persons": [
   {
@@ -39,7 +39,7 @@
    "hit_pct": 66.3,
    "active": null,
    "active_target": null,
-   "week_add": null,
+   "week_add": -53.0,
    "active_pct": null,
    "active_share": null
   },
@@ -57,7 +57,7 @@
    "hit_pct": 86.2,
    "active": 98.0,
    "active_target": null,
-   "week_add": null,
+   "week_add": -197.0,
    "active_pct": null,
    "active_share": 41.52542372881356
   },
@@ -75,7 +75,7 @@
    "hit_pct": 84.4,
    "active": null,
    "active_target": null,
-   "week_add": null,
+   "week_add": -36.0,
    "active_pct": null,
    "active_share": null
   },
@@ -93,7 +93,7 @@
    "hit_pct": 73.5,
    "active": 41.0,
    "active_target": 30.0,
-   "week_add": null,
+   "week_add": -107.0,
    "active_pct": 136.66666666666666,
    "active_share": 17.372881355932204
   },
@@ -111,7 +111,7 @@
    "hit_pct": 51.9,
    "active": 87.0,
    "active_target": null,
-   "week_add": null,
+   "week_add": -58.0,
    "active_pct": null,
    "active_share": 36.86440677966102
   },
@@ -129,7 +129,7 @@
    "hit_pct": 57.8,
    "active": 10.0,
    "active_target": null,
-   "week_add": null,
+   "week_add": -49.0,
    "active_pct": null,
    "active_share": 4.23728813559322
   }
