@@ -2,7 +2,7 @@
  "meta": {
   "data_ds": "2026-12-19",
   "goods_ds": "2026-12-17",
-  "update_time": "2026-12-19 10:35",
+  "update_time": "2026-12-19 11:09",
   "month": "2026-12",
   "quarter": "FY27Q3",
   "month_time": 61.3,
@@ -19,9 +19,9 @@
   "quarter_pct": 71.00483381992396,
   "hit": 28528.0,
   "hit_pct": 75.57286285729423,
-  "active": 236.0,
-  "active_target": 30.0,
-  "active_pct": 786.6666666666666,
+  "active": 200.0,
+  "active_target": 209.0,
+  "active_pct": 95.69377990430623,
   "week_add": -500.0
  },
  "persons": [
@@ -37,11 +37,11 @@
    "hit": 4591.0,
    "hit_target": 6975.0,
    "hit_pct": 65.8,
-   "active": null,
-   "active_target": null,
+   "active": 52.0,
+   "active_target": 52.0,
    "week_add": -53.0,
-   "active_pct": null,
-   "active_share": null
+   "active_pct": 100.0,
+   "active_share": 26.0
   },
   {
    "name": "漆螯童",
@@ -55,11 +55,11 @@
    "hit": 8831.0,
    "hit_target": 9989.0,
    "hit_pct": 88.4,
-   "active": 98.0,
-   "active_target": null,
+   "active": 70.0,
+   "active_target": 79.0,
    "week_add": -197.0,
-   "active_pct": null,
-   "active_share": 41.52542372881356
+   "active_pct": 88.60759493670885,
+   "active_share": 35.0
   },
   {
    "name": "李怡萍",
@@ -73,11 +73,11 @@
    "hit": 5753.0,
    "hit_target": 6913.0,
    "hit_pct": 83.2,
-   "active": null,
-   "active_target": null,
+   "active": 40.0,
+   "active_target": 35.0,
    "week_add": -36.0,
-   "active_pct": null,
-   "active_share": null
+   "active_pct": 114.28571428571428,
+   "active_share": 20.0
   },
   {
    "name": "邓晓东",
@@ -91,11 +91,11 @@
    "hit": 5505.0,
    "hit_target": 7264.0,
    "hit_pct": 75.8,
-   "active": 41.0,
-   "active_target": 30.0,
+   "active": 30.0,
+   "active_target": 26.0,
    "week_add": -107.0,
-   "active_pct": 136.66666666666666,
-   "active_share": 17.372881355932204
+   "active_pct": 115.38461538461537,
+   "active_share": 15.0
   },
   {
    "name": "牛群",
@@ -109,11 +109,11 @@
    "hit": 1355.0,
    "hit_target": 2492.0,
    "hit_pct": 54.4,
-   "active": 87.0,
-   "active_target": null,
+   "active": 2.0,
+   "active_target": 3.0,
    "week_add": -58.0,
-   "active_pct": null,
-   "active_share": 36.86440677966102
+   "active_pct": 66.66666666666666,
+   "active_share": 1.0
   },
   {
    "name": "程碧瑶",
@@ -127,11 +127,11 @@
    "hit": 2493.0,
    "hit_target": 4116.0,
    "hit_pct": 60.6,
-   "active": 10.0,
-   "active_target": null,
+   "active": 6.0,
+   "active_target": 14.0,
    "week_add": -49.0,
-   "active_pct": null,
-   "active_share": 4.23728813559322
+   "active_pct": 42.857142857142854,
+   "active_share": 3.0
   }
  ]
 }
